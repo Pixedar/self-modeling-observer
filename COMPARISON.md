@@ -28,3 +28,9 @@ For questions about mind, the comparison makes “a system has a self-model” t
 ## When the rule changed · 5 November 2026
 
 A follow-up made the previously weaker framing stronger through a hidden activation intervention. In the tested 14B route, Qwen revised its forecast and changed its choices when that forecast was shown in the decision prompt. In the tested 8B route, forecasts could reflect the change while its written account still described the old rule. This separates an estimate that stays responsive to outcomes from the mechanism that lets an estimate guide action. [Read the matched reversal tests](https://github.com/Pixedar/jspace-internal-mirror/blob/main/followups/REVERSAL.md).
+
+## Reading a state and making it count · 8 November 2026
+
+The original attention reader feeds its prediction directly into its selection rule. In Internal Mirror, the route through language has more places to fail. A trained reader could tell which pattern of activity was present when the prompt stayed fixed, yet its report scarcely changed retention in the three-option task. In a separate keep-or-change task, the report strongly affected the decision. An independently retrained reader said “I like” for most states regardless of their labels, so the decision received little information about the difference.
+
+A hybrid experiment makes the contrast sharper. After the controller’s map was scrambled, letting it relearn reduced late reversals in the measured direction of activity from 86% to 45%, close to the 41% accurate-map reference. Qwen's own answers about where its activity was heading rarely named the next measured direction. The direct route could repair a particular feedback loop while the verbal account revealed little about that repair. [8 November study and controls](https://pixedar.github.io/projects/self-awareness/internal-mirror/november-8.html)

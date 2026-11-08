@@ -15,6 +15,8 @@ Wiktor Tomasik · external reader snapshot, 3 November 2026 · Internal Mirror e
 
 The two routes separate a persistent way of looking, an explicit description of what happens, and using that description to decide. In the external reader a forecast acts inside the selection rule. In Internal Mirror a description acts through the choice prompt. [Read the illustrated comparison](https://pixedar.github.io/projects/self-awareness/attention-reader/study/index.html#two-research-paths) · [Internal Mirror code and results](https://github.com/Pixedar/jspace-internal-mirror) · [Companion evidence DOI, reserved](https://doi.org/10.5281/zenodo.23989888)
 
+The [8 November update](https://pixedar.github.io/projects/self-awareness/internal-mirror/november-8.html) tests where self-related information reaches action. A trained Qwen reader could name an active state, yet the name alone scarcely changed which state it kept. A report about preference strongly steered the choice, while reading the relevant preference proved unreliable in a fresh run. A separate controller recovered after damage when it could relearn its feedback map. [Updated comparison](COMPARISON.md)
+
 ## The external attention reader
 
 The project starts from a question about self-understanding. Can a system learn something about how it processes information and use that knowledge to change what it does next? Attention schema theory offers one concrete example: a simplified model of attention might help regulate attention itself.
