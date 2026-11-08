@@ -6,16 +6,13 @@ Wiktor Tomasik · published research snapshot, 3 November 2026
 
 [Interactive study](https://pixedar.github.io/projects/self-awareness/attention-reader/study/index.html) · [Reader model](https://huggingface.co/Pixedar/jspace-strange-loop) · [Experimental data](https://huggingface.co/datasets/Pixedar/jspace-strange-loop-evidence) · [Companion Space](https://huggingface.co/spaces/Pixedar/strange-loop-in-j-space) · [Citation](CITATION.cff)
 
-## Two paths into self-modeling
+## Two ways to feed a measurement back into a model
 
-Wiktor Tomasik · external reader snapshot, 3 November 2026 · Internal Mirror experiments begun 4–5 November 2026
+This project follows a reader attached to Qwen that learns what its own selection will emphasize. The forecast helps set its next attention weights. The original architecture, visualizations and eight chapters follow below.
 
-- **The external attention reader** learns what its own selection tends to emphasize and feeds the forecast back into selection. Different selection habits could persist even when the compact pictures mostly followed the same text. The original architecture, visualizations and eight chapters are below.
-- **J-space Internal Mirror** lets Qwen interpret a word readout of its own activity and choose changes through an instrument. Qwen learned to forecast that the “own workspace” label weakened a word’s influence, yet kept choosing as though the label strengthened it. At 8B, quoting its own conclusion at decision time changed strong-word choices in 27 of 36 runs. One run adopted “strangers” from a readout shaped by its earlier interventions.
+The companion study **Strange Loops in Qwen** follows a different route. Qwen sees words decoded from its activity and can use them in writing or choose an intervention. In one run, a word it found in the readout became a subject of its next intervention. In controlled tests, the wording of a report could change a choice even when the report gave a poor account of the active state.
 
-The two routes separate a persistent way of looking, an explicit description of what happens, and using that description to decide. In the external reader a forecast acts inside the selection rule. In Internal Mirror a description acts through the choice prompt. [Read the illustrated comparison](https://pixedar.github.io/projects/self-awareness/attention-reader/study/index.html#two-research-paths) · [Internal Mirror code and results](https://github.com/Pixedar/jspace-internal-mirror) · [Companion evidence DOI, reserved](https://doi.org/10.5281/zenodo.23989888)
-
-The [8 November update](https://pixedar.github.io/projects/self-awareness/internal-mirror/november-8.html) tests where self-related information reaches action. A trained Qwen reader could name an active state, yet the name alone scarcely changed which state it kept. A report about preference strongly steered the choice, while reading the relevant preference proved unreliable in a fresh run. A separate controller recovered after damage when it could relearn its feedback map. [Updated comparison](COMPARISON.md)
+[Read the comparison](https://pixedar.github.io/projects/self-awareness/internal-mirror/#compare) · [Start Strange Loops in Qwen](https://pixedar.github.io/projects/self-awareness/internal-mirror/) · [Companion code and evidence](https://github.com/Pixedar/qwen-strange-loops)
 
 ## The external attention reader
 
