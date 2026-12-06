@@ -1,7 +1,7 @@
 # Research v7b — does the state know whether its own read worked? (design, written before results, 14 Oct 2026)
 
 ## Why
-Today's main experiment (`RESULTS.md`) shows a state that represents *which animal matters* and steers the model's
+The main experiment of 14 October (`RESULTS.md`) shows a state that represents *which animal matters* and steers the model's
 read through that representation. That is a representation of what matters for the task, not yet of the system's own
 processing. The next step: let the system's own reads sometimes fail and ask whether the state represents what happened to its own read, and uses that to read again.
 

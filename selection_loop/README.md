@@ -57,5 +57,5 @@ per-dimension standardisation), Qwen2.5-3B-Instruct open access `--lw 12 --lr 24
   random directions, present and absent animals);
 * `own_read.md` — reads that can fail (section 5.4);
 * `open_access.md` — open access at 0.5B and 3B (section 5.5);
-* `eval/` — the evaluation summaries (JSON) behind these tables. Arrays and trained weights are in the dataset
-  [Pixedar/jspace-strange-loop](https://huggingface.co/datasets/Pixedar/jspace-strange-loop) under `selection_loop/`.
+* `eval/` — the evaluation summaries (JSON) behind these tables. Arrays and trained weights are kept
+  in the author's archive (`selection_loop/`).

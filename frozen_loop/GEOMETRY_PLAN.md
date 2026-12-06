@@ -86,8 +86,8 @@ words with ≥ 5 % prevalence). Causal confirmation of any coordinate is a GPU s
 
 ## 4. Outputs
 
-`research_v5/results/geom_<model>.json` (all numbers), figures `research_v5/results/figs/geom_*.png`, raw outputs on HF
-`Pixedar/jspace-v3` prefix `v5/geom/`. Compute: one Vast instance, CPU analysis, unattended, uploads and self-destroys.
+`research_v5/results/geom_<model>.json` (all numbers), figures `research_v5/results/figs/geom_*.png`, raw outputs in the
+author's private archive (`v5/geom/`). Compute: one rented GPU machine (Vast.ai); CPU analysis.
 
 ## 5. Prospective phase (v5, after qualification; summary — details in PROTOCOL_V5 §10)
 

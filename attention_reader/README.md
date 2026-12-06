@@ -4,7 +4,7 @@ Wiktor Tomasik · 3 November 2026
 
 Start with [the unified research explanation](RESEARCH_REPORT.md) or the [public chaptered study](https://pixedar.github.io/projects/self-awareness/attention-reader/study/index.html). The study includes architecture details, measured passages and responses, and synchronized recorded paths. It runs no language model in the browser.
 
-The c8 reader remains the default reference. Its tensors are identical to the reader used in the new recorded experiments. Picture reductions, influence comparators and interpretation-to-attention feedback are distinct variants; the newest recorded variants have not been tested for live language behavior. No successful full fine-tuned J-workspace fusion is supplied.
+The c8 reader remains the default reference. Its tensors are identical to the reader used in the new recorded experiments. Picture reductions, influence comparators and interpretation-to-attention feedback are distinct variants; these recorded variants have not been tested for live language behavior. No successful full fine-tuned J-workspace fusion is supplied.
 
 ## Reproduction
 

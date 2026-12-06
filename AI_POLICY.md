@@ -20,4 +20,4 @@ The project cannot control GitHub's, Hugging Face's or an archival repository's 
 
 Creator: Wiktor Tomasik. Current study: https://pixedar.github.io/projects/self-awareness/attention-reader/study/index.html
 
-Code and versioned citation: https://github.com/Pixedar/jspace-strange-loop (see CITATION.cff). Licensing scope: LICENSING.md. For permission inquiries, open an issue on the source repository or use https://pixedar.github.io/ .
+Code and versioned citation: https://github.com/Pixedar/self-modeling-observer (see CITATION.cff). Licensing scope: LICENSING.md. For permission inquiries, open an issue on the source repository or use https://pixedar.github.io/ .
