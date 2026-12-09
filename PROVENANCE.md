@@ -18,6 +18,7 @@ The signed tag `v4.1` changes the presentation only: the README, two figures, th
 
 - Signed tags, with the dates recorded in the signed tag objects: v1.0 on 13 October 2026, 00:56 CEST; v2.0 on 13 October, 16:00; v3.0 on 14 October, 19:56; v4.0 on 19 October, 03:53; v4.0.1 on 19 October, 03:56; v4.0.2 on 19 October, 09:42; study-2026-11-03 on 3 November, 23:38 CET.
 - GitHub records the creation of this repository on 12 October 2026.
+- 6 December 2026, 20:30 UTC: Software Heritage archived this repository, snapshot `swh:1:snp:a14d08a096df4daa932309c919d37b3517705141`.
 - Hugging Face commit dates: the Space `strange-loop-in-j-space` from 8 October 2026, the reader weights from 1 November 2026 and the curated evidence from 3 November 2026.
 - The study continued in [inward-cognition](https://github.com/Pixedar/inward-cognition), first released on 5 November 2026.
 
